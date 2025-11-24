@@ -1,0 +1,23 @@
+{
+  "name": "mini-ai-interview-screener",
+  "version": "1.0.0",
+  "description": "Backend service: evaluate candidate answers with ChatGPT and rank candidates",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.1.4",
+    "express": "^4.18.2"
+  },
+  "optionalDependencies": {
+    "ajv": "^8.12.0",
+    "p-limit": "^4.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
